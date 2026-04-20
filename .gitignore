@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment variables (IMPORTANT)
+.env
+.env.*
+!.env.example
+
+# Build / output
+dist/
+build/
+
+# Cache
+.cache/
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+
+# Optional lock files (team decision)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Database (if local files)
+*.sqlite
+*.db
+
+# Uploads (if storing files)
+uploads/
